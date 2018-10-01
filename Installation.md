@@ -1,0 +1,27 @@
+The follwing guide applise for RDM-UIControl and needs to run on MacOS.
+Install Xcode10 and get a Jailbroken device with Poke++ to get started.
+You can run multiple devices. Follow these instructions for each device in a new folder.
+
+# Setting up Poke++
+- Fake Location: On
+- Time to Save Location: Startup/Forever
+- Enable Workder Mode: On
+- URL: `http://localhost:8080/data` (yes always localhost!)
+- Frequency (Seconds): 1
+- Fake Location Fetch: On
+- URL: `http://localhost:8080/loc`  (yes always localhost!)
+
+# Setting up the Xcode project
+- Clone the project `git clone https://github.com/123FLO321/RealDeviceMap-UIControl`
+- Open the Xcode Project 
+- Open RealDeviceRaidMap-UIControl -> RealDeviceMap-UIControl -> RealDeviceMapUITest.swift
+- Edit uuid to match your devices uuid (get the id with Window -> Devices and Simulators -> Devices -> Your Device -> Identifier)
+- Edit backendURLBaseString to your server where RDM is running on. <br>
+It needs to acces the WebHook server by default running at port 9001. <br>
+Check if you can acces that url on your phone. If it says "File / does not exist" it works.
+- Fix code signing issues and bundle id conflicts (type `update` in #boto-spam on our Discord)
+- Close Xcode and edit `run.py`
+- Edit device_id to match the one in the Xcode project
+
+Now start run.py with python2 and it should open Pogo.
+If you get device is not asigned to an instance follow the Instance wiki on RDM.
