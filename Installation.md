@@ -24,4 +24,4 @@ Check if you can acces that url on your phone. If it says "File / does not exist
 - Edit device_id to match the one in the Xcode project
 
 Now start run.py with python2 and it should open Pogo.
-If you get device is not asigned to an instance follow the Instance wiki on RDM.
+If you get device is not asigned to an instance follow the Instances wiki on RDM.
