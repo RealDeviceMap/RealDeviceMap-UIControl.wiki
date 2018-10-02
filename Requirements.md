@@ -1,6 +1,9 @@
-Requirements for RealDeviceMap-UIControl
+# Requirements for RealDeviceMap-UIControl
 
 - MacOS (real or VM) with **Xcode**
-- Jailbroken iPhone with [[Poke++|https://globalplusplus.com]] installed or None Jailbroken iPhone with [[iSpoofer| https://www.ispoofer.com/ispoofer-for-pokemon-gomapper-version/]] installed.<br>
-Please Note: These are 3rd party apps and we do not own these apps or support them in any way. The usage of these apps might be illegal. iSpoofers edit Niantics binary which is highly illegal. Use on your own risk.
 - Cocoa Pods: `sudo gem install cocoapods`
+
+<strong>The following tow apps are 3rd party apps. We do not own these apps and do notsupport them in any way.<br>Use of PoGo++ and iSpoofers may be in violation of Niantic TOS and either or both apps may be in violation of applicable laws. Use them at your own risk!</strong>
+
+- Jailbroken iPhone with [[Poke++|https://globalplusplus.com]] installed or 
+- None Jailbroken iPhone with [[iSpoofer| https://www.ispoofer.com/ispoofer-for-pokemon-gomapper-version/]] installed
