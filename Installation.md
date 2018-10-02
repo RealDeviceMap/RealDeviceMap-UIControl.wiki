@@ -14,7 +14,7 @@ You can run multiple devices. Follow these instructions for each device in a new
 # Setting up the Xcode project
 - Clone the project `git clone https://github.com/123FLO321/RealDeviceMap-UIControl`
 - Go into that folder
-- Run `pod install`
+- Run `pod install` (go grab a coffee while you run this the first time)
 - Open the Xcode Project (`open RealDeviceMap-UIControl.xcworkspace`)
 - Open RealDeviceRaidMap-UIControl -> RealDeviceMap-UIControl -> RealDeviceMapUITest.swift
 - Edit `uuid` to match your devices uuid (get the id with Window -> Devices and Simulators -> Devices -> Your Device -> Identifier)
