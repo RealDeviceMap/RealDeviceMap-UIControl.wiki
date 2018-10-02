@@ -13,15 +13,17 @@ You can run multiple devices. Follow these instructions for each device in a new
 
 # Setting up the Xcode project
 - Clone the project `git clone https://github.com/123FLO321/RealDeviceMap-UIControl`
-- Open the Xcode Project 
+- Go into that folder
+- Run `pod install`
+- Open the Xcode Project (`open RealDeviceMap-UIControl.xcworkspace`)
 - Open RealDeviceRaidMap-UIControl -> RealDeviceMap-UIControl -> RealDeviceMapUITest.swift
-- Edit uuid to match your devices uuid (get the id with Window -> Devices and Simulators -> Devices -> Your Device -> Identifier)
-- Edit backendURLBaseString to your server where RDM is running on. <br>
+- Edit `uuid` to match your devices uuid (get the id with Window -> Devices and Simulators -> Devices -> Your Device -> Identifier)
+- Edit `backendURLBaseString` to your server where RDM is running on. <br>
 It needs to acces the WebHook server by default running at port 9001. <br>
 Check if you can acces that url on your phone. If it says "File / does not exist" it works.
 - Fix code signing issues and bundle id conflicts (type `update` in #boto-spam on our Discord)
 - Close Xcode and edit `run.py`
-- Edit device_id to match the one in the Xcode project
+- Edit `device_id to match the one in the Xcode project
 
 Now start run.py with python2 and it should open Pogo.
 If you get device is not asigned to an instance follow the Instances wiki on RDM.
