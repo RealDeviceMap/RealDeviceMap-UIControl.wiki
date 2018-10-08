@@ -28,7 +28,7 @@ Check if you can acces that url on your phone. If it says "File / does not exist
 - Fix code signing issues and bundle id conflicts (type `update` in #boto-spam on our Discord)
 - Close Xcode and edit `run.py`
 - Edit `device_id to match the one in the Xcode project
-- If you use iSpoofer install [[idevicelocation|https://github.com/123FLO321/RealDeviceRaidMap/wiki/Full-Auto#install-idevicelocation-only-on-macos]] and edit and run `spoof.py`
+- If you use iSpoofer install [[idevicelocation|https://github.com/123FLO321/RealDeviceRaidMap/wiki/Full-Auto#install-idevicelocation-only-on-macos]] and edit and run `spoof.py` (`python2 spoof.py`)
 
-Now start run.py with python2 and it should open Pogo.
+Now start run.py with python2 (`python2 run.py`) and it should open Pogo.
 If you get device is not asigned to an instance follow the Instances wiki on RDM.
