@@ -1,6 +1,8 @@
 # Requirements for RealDeviceMap-UIControl
 
 - MacOS (real or VM) with **Xcode**
+- Homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`
 - Cocoa Pods: `sudo gem install cocoapods`
 - Pyton Request via pip2: `pip2 install requests`
 
