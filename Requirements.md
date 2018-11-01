@@ -9,4 +9,4 @@
 <strong>The following tow apps are 3rd party apps. We do not own these apps and do notsupport them in any way.<br>Use of PoGo++ and iSpoofers may be in violation of Niantic TOS and either or both apps may be in violation of applicable laws. Use them at your own risk!</strong>
 
 - None Jailbroken iPhone with [[iSpoofer| https://www.ispoofer.com/ispoofer-for-pokemon-gomapper-version/]]
-- None Jailbroken iPhone with[[Poke++|https://globalplusplus.com]]
+- None Jailbroken iPhone with [[Poke++|https://globalplusplus.com]]
